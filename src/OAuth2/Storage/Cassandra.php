@@ -191,7 +191,7 @@ class Cassandra implements
      * @param string $id_token
      * @return bool
      */
-    public function setAuthorizationCode($authorization_code, $client_id, $user_id, $redirect_uri, $expires, $scope = null, $id_token = null, $code_challenge = null, $code_challenge_method = null)
+    public function setAuthorizationCode($authorization_code, $client_id, $user_id, $redirect_uri, $expires = 0, $scope = null, $id_token = null, $code_challenge = null, $code_challenge_method = null)
     {
         return $this->setValue(
             $this->config['code_key'] . $authorization_code,
@@ -375,7 +375,7 @@ class Cassandra implements
      * @param null $scope
      * @return bool
      */
-    public function setRefreshToken($refresh_token, $client_id, $user_id, $expires, $scope = null)
+    public function setRefreshToken($refresh_token, $client_id, $user_id = 0, $expires = 0, $scope = null)
     {
         return $this->setValue(
             $this->config['refresh_token_key'] . $refresh_token,
@@ -410,7 +410,7 @@ class Cassandra implements
      * @param null $scope
      * @return bool
      */
-    public function setAccessToken($access_token, $client_id, $user_id, $expires, $scope = null)
+    public function setAccessToken($access_token, $client_id, $user_id = 0, $expires = 0, $scope = null)
     {
         return $this->setValue(
             $this->config['access_token_key'] . $access_token,

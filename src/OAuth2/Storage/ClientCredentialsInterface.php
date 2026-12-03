@@ -26,7 +26,7 @@ interface ClientCredentialsInterface extends ClientInterface
      *
      * @ingroup oauth2_section_3
      */
-    public function checkClientCredentials(string $client_id, string $client_secret = null);
+    public function checkClientCredentials(string $client_id, ?string $client_secret = null);
 
     /**
      * Determine if the client is a "public" client, and therefore

@@ -45,7 +45,7 @@ interface AccessTokenInterface
      *
      * @ingroup oauth2_section_4
      */
-    public function setAccessToken(string $oauth_token, string $client_id, int $user_id = 0, int $expires = 0, string $scope = null);
+    public function setAccessToken(string $oauth_token, string $client_id, int $user_id = 0, int $expires = 0, ?string $scope = null);
 
     /**
      * Expire an access token.

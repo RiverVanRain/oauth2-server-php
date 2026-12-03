@@ -60,7 +60,7 @@ interface RefreshTokenInterface
      *
      * @ingroup oauth2_section_6
      */
-    public function setRefreshToken(string $refresh_token, string $client_id, int $user_id = 0, int $expires = 0, string $scope = null);
+    public function setRefreshToken(string $refresh_token, string $client_id, int $user_id = 0, int $expires = 0, ?string $scope = null);
 
     /**
      * Expire a used refresh token.

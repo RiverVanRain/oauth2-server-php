@@ -31,5 +31,5 @@ interface UserClaimsInterface
      *
      * @see http://openid.net/specs/openid-connect-core-1_0.html#ScopeClaims
      */
-    public function getUserClaims(int $user_id = 0, string $scope);
+    public function getUserClaims(int|null $user_id, string $scope);
 }

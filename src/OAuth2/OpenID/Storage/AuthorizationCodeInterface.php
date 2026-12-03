@@ -34,5 +34,5 @@ interface AuthorizationCodeInterface extends BaseAuthorizationCodeInterface
      *
      * @ingroup oauth2_section_4
      */
-    public function setAuthorizationCode(string $code, string $client_id, int $user_id = 0, string $redirect_uri, int $expires = 0, string $scope = null, string $id_token = null, string $code_challenge = null, string $code_challenge_method = null);
+    public function setAuthorizationCode(string $code, string $client_id, int|null $user_id, string $redirect_uri, int $expires = 0, ?string $scope = null, ?string $id_token = null, ?string $code_challenge = null, ?string $code_challenge_method = null);
 }

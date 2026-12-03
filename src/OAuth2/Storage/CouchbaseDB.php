@@ -146,7 +146,7 @@ class CouchbaseDB implements
         return is_null($token) ? false : $token;
     }
 
-    public function setAccessToken($access_token, $client_id, $user_id, $expires, $scope = null)
+    public function setAccessToken($access_token, $client_id, $user_id = 0, $expires = 0, $scope = null)
     {
         // if it exists, update it.
         if ($this->getAccessToken($access_token)) {
@@ -178,7 +178,7 @@ class CouchbaseDB implements
         return is_null($code) ? false : $code;
     }
 
-    public function setAuthorizationCode($code, $client_id, $user_id, $redirect_uri, $expires, $scope = null, $id_token = null, $code_challenge = null, $code_challenge_method = null)
+    public function setAuthorizationCode($code, $client_id, $user_id, $redirect_uri, $expires = 0, $scope = null, $id_token = null, $code_challenge = null, $code_challenge_method = null)
     {
         // if it exists, update it.
         if ($this->getAuthorizationCode($code)) {
@@ -244,7 +244,7 @@ class CouchbaseDB implements
         return is_null($token) ? false : $token;
     }
 
-    public function setRefreshToken($refresh_token, $client_id, $user_id, $expires, $scope = null)
+    public function setRefreshToken($refresh_token, $client_id, $user_id = 0, $expires = 0, $scope = null)
     {
         $this->setObjectByType('refresh_token_table', $refresh_token, array(
             'refresh_token' => $refresh_token,
